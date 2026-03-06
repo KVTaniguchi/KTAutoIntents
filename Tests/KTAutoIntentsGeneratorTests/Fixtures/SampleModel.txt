@@ -1,0 +1,18 @@
+// This is a plain-text test fixture used by SwiftModelParserTests.
+// It intentionally contains Swift source as raw text (not compiled into any target).
+
+@Model
+final class Book: AutoIntentable {
+    var title: String
+    var author: String
+    var genre: String
+    var pageCount: Int
+    var isRead: Bool
+    var rating: Double?
+    var isbn: String?
+
+    static var intentDisplayName: String { "Book" }
+    static var intentDescription: String { "A book in the user's reading library" }
+    static var intentKeywords: [String] { ["book", "reading", "library", "novel"] }
+    static var intentSearchablePropertyNames: [String] { ["title", "author", "genre", "isRead"] }
+}
